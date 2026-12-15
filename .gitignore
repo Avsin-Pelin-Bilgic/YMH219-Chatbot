@@ -1,0 +1,20 @@
+# Derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# IDE / araçlar
+.idea/
+.vscode/
+*.DotSettings.user
+
+# Gizli bilgiler (bulut API anahtarı kullanırsanız buraya ekleyin)
+appsettings.Secrets.json
+*.key
+.env
+
+# Yerel sohbet kayıtları
+sohbet_*.json
